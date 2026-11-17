@@ -732,6 +732,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <button onclick="filterGallery('leitura')" id="filter-leitura" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Projeto Leitura</button>
                     <button onclick="filterGallery('feira')" id="filter-feira" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Feira do Conhecimento</button>
                     <button onclick="filterGallery('culminancia')" id="filter-culminancia" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Culminância IFA</button>
+                    <button onclick="filterGallery('envelhecimento')" id="filter-envelhecimento" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Envelhecimento Saudável</button>
                     <button onclick="filterGallery('gincana')" id="filter-gincana" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Gincana das Cores</button>
                     <button onclick="filterGallery('dia-professor')" id="filter-dia-professor" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Dia do Professor</button>
                     <button onclick="filterGallery('dia-crianca')" id="filter-dia-crianca" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition-all">Dia da Criança</button>
@@ -742,6 +743,123 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <p id="gallery-hint" class="text-center text-sm text-slate-500 -mt-8 mb-8">Escolha um evento acima para ver todas as fotos.</p>
             <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" data-category="envelhecimento" onclick="openLightbox('img/envelhecimento-2026-01.jpg', 'Lembrança entregue pela turma 3.1')">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="img/envelhecimento-2026-01-mini.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Estudante e idosa com o porta-retrato e a suculenta entregues pela turma" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white transition-opacity duration-300">
+                            <i class="fa-solid fa-magnifying-glass-plus text-3xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Lembrança entregue pela turma 3.1</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" data-category="envelhecimento" onclick="openLightbox('img/envelhecimento-2026-02.jpg', 'Partida de dominó')">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="img/envelhecimento-2026-02-mini.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Estudantes e idoso jogando dominó na Associação Beneficente Frei Rogério" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white transition-opacity duration-300">
+                            <i class="fa-solid fa-magnifying-glass-plus text-3xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Partida de dominó</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" data-category="envelhecimento" onclick="openLightbox('img/envelhecimento-2026-03.jpg', 'Cuidados com as unhas')">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="img/envelhecimento-2026-03-mini.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Estudante pintando as unhas de uma idosa" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white transition-opacity duration-300">
+                            <i class="fa-solid fa-magnifying-glass-plus text-3xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Cuidados com as unhas</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" data-category="envelhecimento" onclick="openLightbox('img/envelhecimento-2026-04.jpg', 'Massagem nas mãos')">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="img/envelhecimento-2026-04-mini.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Estudante fazendo massagem nas mãos de uma idosa" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white transition-opacity duration-300">
+                            <i class="fa-solid fa-magnifying-glass-plus text-3xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Massagem nas mãos</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-extra bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" style="display:none" data-category="envelhecimento" onclick="openVideoModal('img/envelhecimento-2026-video-01.mp4', 'Vídeo: dança entre estudantes e idosos (1/5)')">
+                    <div class="h-56 overflow-hidden relative bg-brand-navy">
+                        <img src="img/envelhecimento-2026-video-01-capa.jpg" class="w-full h-full object-cover opacity-80" alt="Vídeo: dança entre estudantes e idosos (1/5)" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/40 group-hover:bg-brand-navy/60 flex items-center justify-center text-white transition-all duration-300">
+                            <i class="fa-solid fa-circle-play text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Vídeo: dança entre estudantes e idosos (1/5)</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-extra bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" style="display:none" data-category="envelhecimento" onclick="openVideoModal('img/envelhecimento-2026-video-02.mp4', 'Vídeo: dança entre estudantes e idosos (2/5)')">
+                    <div class="h-56 overflow-hidden relative bg-brand-navy">
+                        <img src="img/envelhecimento-2026-video-02-capa.jpg" class="w-full h-full object-cover opacity-80" alt="Vídeo: dança entre estudantes e idosos (2/5)" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/40 group-hover:bg-brand-navy/60 flex items-center justify-center text-white transition-all duration-300">
+                            <i class="fa-solid fa-circle-play text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Vídeo: dança entre estudantes e idosos (2/5)</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-extra bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" style="display:none" data-category="envelhecimento" onclick="openVideoModal('img/envelhecimento-2026-video-03.mp4', 'Vídeo: dança entre estudantes e idosos (3/5)')">
+                    <div class="h-56 overflow-hidden relative bg-brand-navy">
+                        <img src="img/envelhecimento-2026-video-03-capa.jpg" class="w-full h-full object-cover opacity-80" alt="Vídeo: dança entre estudantes e idosos (3/5)" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/40 group-hover:bg-brand-navy/60 flex items-center justify-center text-white transition-all duration-300">
+                            <i class="fa-solid fa-circle-play text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Vídeo: dança entre estudantes e idosos (3/5)</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-extra bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" style="display:none" data-category="envelhecimento" onclick="openVideoModal('img/envelhecimento-2026-video-04.mp4', 'Vídeo: dança entre estudantes e idosos (4/5)')">
+                    <div class="h-56 overflow-hidden relative bg-brand-navy">
+                        <img src="img/envelhecimento-2026-video-04-capa.jpg" class="w-full h-full object-cover opacity-80" alt="Vídeo: dança entre estudantes e idosos (4/5)" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/40 group-hover:bg-brand-navy/60 flex items-center justify-center text-white transition-all duration-300">
+                            <i class="fa-solid fa-circle-play text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Vídeo: dança entre estudantes e idosos (4/5)</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-extra bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" style="display:none" data-category="envelhecimento" onclick="openVideoModal('img/envelhecimento-2026-video-05.mp4', 'Vídeo: dança entre estudantes e idosos (5/5)')">
+                    <div class="h-56 overflow-hidden relative bg-brand-navy">
+                        <img src="img/envelhecimento-2026-video-05-capa.jpg" class="w-full h-full object-cover opacity-80" alt="Vídeo: dança entre estudantes e idosos (5/5)" loading="lazy">
+                        <div class="absolute inset-0 bg-brand-navy/40 group-hover:bg-brand-navy/60 flex items-center justify-center text-white transition-all duration-300">
+                            <i class="fa-solid fa-circle-play text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-brand-navy">Vídeo: dança entre estudantes e idosos (5/5)</h4>
+                        <p class="text-xs text-brand-teal font-medium uppercase tracking-wider">Envelhecimento Saudável</p>
+                    </div>
+                </div>
+
                 <div class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer transition-all duration-300" data-category="gincana" onclick="openLightbox('img/gincana-cores-2026-resultado.jpg', 'Resultado final da Gincana das Cores')">
                     <div class="h-56 overflow-hidden relative">
                         <img src="img/gincana-cores-2026-resultado-mini.jpg" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" alt="Cartaz com o resultado final da Gincana das Cores" loading="lazy">
@@ -1186,6 +1304,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
+                <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 shadow-sm flex flex-col h-full group">
+                    <div class="h-48 relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-brand-accent text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 uppercase tracking-wide">Projeto</span>
+                        <img src="img/envelhecimento-2026-02-mini.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Estudantes da turma 3.1 jogando dominó com um idoso na Associação Beneficente Frei Rogério">
+                    </div>
+                    <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
+                        <div class="space-y-2">
+                            <span class="text-xs text-slate-400 flex items-center gap-1"><i class="fa-regular fa-calendar"></i> Outubro e Novembro, 2026</span>
+                            <h3 class="text-lg font-bold text-brand-navy group-hover:text-brand-teal transition-colors leading-snug">Turma 3.1 visita a Associação Beneficente Frei Rogério no Projeto Envelhecimento Saudável</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3">Em duas visitas, os estudantes conheceram os idosos da instituição e voltaram com jogos, contação de histórias, cuidados com as unhas, massagem, música e dança.</p>
+                        </div>
+                        <button onclick="openNewsModal('envelhecimento')" class="text-sm font-bold text-brand-navy hover:text-brand-teal flex items-center gap-1 mt-2 focus:outline-none">
+                            Ler notícia completa <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
                 <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 shadow-sm flex flex-col h-full group">
                     <div class="h-48 relative overflow-hidden">
                         <span class="absolute top-4 left-4 bg-brand-teal text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 uppercase tracking-wide">Eventos</span>
@@ -1788,6 +1922,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             if (category === 'dia-crianca') activeBtnId = 'filter-dia-crianca';
             if (category === 'dia-professor') activeBtnId = 'filter-dia-professor';
             if (category === 'gincana') activeBtnId = 'filter-gincana';
+            if (category === 'envelhecimento') activeBtnId = 'filter-envelhecimento';
 
             const activeBtn = document.getElementById(activeBtnId);
             activeBtn.classList.add('bg-brand-navy', 'text-white');
@@ -1931,6 +2066,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const newsModalContent = document.getElementById('news-modal-content');
 
         const newsData = {
+            envelhecimento: {
+                tag: 'Projeto',
+                colorClass: 'bg-brand-accent',
+                date: '27 de Outubro e 10 de Novembro, 2026',
+                title: 'Turma 3.1 visita a Associação Beneficente Frei Rogério no Projeto Envelhecimento Saudável',
+                paragraphs: [
+                    'Como parte do Projeto Envelhecimento Saudável, os estudantes da turma 3.1 da E.E.B. Marechal Eurico Gaspar Dutra fizeram duas visitas à Associação Beneficente Frei Rogério, em Curitibanos.',
+                    'Na primeira visita, em 27 de outubro, os estudantes conheceram os idosos da instituição. Foi um momento de aproximação, com conversas, troca de experiências e escuta das histórias de vida de cada um.',
+                    'Na segunda visita, em 10 de novembro, os estudantes voltaram com atividades preparadas para os idosos: jogos, contação de histórias, cuidados com as unhas, massagem, música e dança. A tarde foi de alegria, carinho e muita interação entre as gerações.',
+                    'A experiência levou os estudantes a refletir sobre o envelhecimento, a importância do cuidado e do respeito à pessoa idosa e o papel de cada um na construção de uma sociedade mais acolhedora. O aprendizado foi além da sala de aula e mostrou que conviver também é uma forma de aprender.',
+                    'Agradecemos à Associação Beneficente Frei Rogério pela acolhida e aos estudantes pelo empenho e pelo carinho em cada encontro.',
+                    '<em>Prof.ª Patrícia Teixeira – Projeto Envelhecimento Saudável</em>'
+                ],
+                photos: [
+                    { src: 'img/envelhecimento-2026-02.jpg', mini: 'img/envelhecimento-2026-02-mini.jpg', caption: 'Partida de dominó entre estudantes e idoso' },
+                    { src: 'img/envelhecimento-2026-03.jpg', mini: 'img/envelhecimento-2026-03-mini.jpg', caption: 'Cuidados com as unhas' },
+                    { src: 'img/envelhecimento-2026-01.jpg', mini: 'img/envelhecimento-2026-01-mini.jpg', caption: 'Lembrança entregue pela turma 3.1: porta-retrato com foto e suculenta' },
+                    { src: 'img/envelhecimento-2026-04.jpg', mini: 'img/envelhecimento-2026-04-mini.jpg', caption: 'Massagem nas mãos' },
+                    { src: 'img/envelhecimento-2026-05.jpg', mini: 'img/envelhecimento-2026-05-mini.jpg', caption: 'Estudante faz massagem nas mãos de uma idosa' },
+                    { src: 'img/envelhecimento-2026-06.jpg', mini: 'img/envelhecimento-2026-06-mini.jpg', caption: 'Conversa entre estudantes e idosas' },
+                    { src: 'img/envelhecimento-2026-07.jpg', mini: 'img/envelhecimento-2026-07-mini.jpg', caption: 'Jogo de cartas entre estudantes e idosos' },
+                    { src: 'img/envelhecimento-2026-08.jpg', mini: 'img/envelhecimento-2026-08-mini.jpg', caption: 'Idoso mostra a lembrança recebida da turma' },
+                    { src: 'img/envelhecimento-2026-09.jpg', mini: 'img/envelhecimento-2026-09-mini.jpg', caption: 'Estudante e idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-10.jpg', mini: 'img/envelhecimento-2026-10-mini.jpg', caption: 'Estudante e idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-11.jpg', mini: 'img/envelhecimento-2026-11-mini.jpg', caption: 'Estudante e idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-12.jpg', mini: 'img/envelhecimento-2026-12-mini.jpg', caption: 'Estudante e idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-13.jpg', mini: 'img/envelhecimento-2026-13-mini.jpg', caption: 'Estudante e idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-14.jpg', mini: 'img/envelhecimento-2026-14-mini.jpg', caption: 'Idosa com a lembrança da visita' },
+                    { src: 'img/envelhecimento-2026-15.jpg', mini: 'img/envelhecimento-2026-15-mini.jpg', caption: 'Estudante entrega a lembrança à equipe da Associação' }
+                ]
+            },
             gincanaCores: {
                 tag: 'Eventos',
                 colorClass: 'bg-brand-teal',
@@ -2287,6 +2453,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         // Notícia -> filtro da galeria onde ficam todas as fotos do evento
         const newsGalleryCategory = {
+            envelhecimento: 'envelhecimento',
             gincanaCores: 'gincana',
             diaProfessor: 'dia-professor',
             diaCrianca: 'dia-crianca',
